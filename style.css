@@ -127,3 +127,4 @@ dialog{background:radial-gradient(90% 40% at 100% 0,#ffc9a4,transparent),var(--b
  .voices h2{font-size:18vw}footer h2{font-size:19vw}
 }
 @media(prefers-reduced-motion:reduce){.glow{animation:none}}
+@media(min-width:761px){.c2 h3{font-size:clamp(32px,3.15vw,54px)}}
