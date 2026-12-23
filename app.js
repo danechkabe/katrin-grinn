@@ -3,7 +3,7 @@ const $=s=>document.querySelector(s),calm=matchMedia('(prefers-reduced-motion:re
 const orbit=$('#orbit'),hero=$('.hero'),dlg=$('#dlg'),cards=[];
 const progs=[...document.querySelectorAll('.programs details')];
 progs.forEach((d,i)=>{const b=document.createElement('button'),q=s=>d.querySelector('summary '+s).textContent;
-  b.className='card prog '+d.dataset.tone;b.innerHTML=`<b>${q('b')}</b><span>${q('span').split(',')[0]}<br>${q('em')}</span>`;b.setAttribute('aria-label','Открыть: '+q('b'));
+  b.className='card prog '+d.dataset.tone;b.innerHTML=`<b>${q('b')}</b><span>${d.dataset.s}<br>${q('em')}</span>`;b.setAttribute('aria-label','Открыть: '+q('b'));
   b.onclick=()=>{if(moved<8)fly(c,d)};const c={el:b,a:i/progs.length*6.283,ring:0,f:0};cards.push(c);orbit.append(b)});
 const small=[0,1,2,3,5,6,7,8,11,14,17,19,22,23];
 small.forEach((n,i)=>{const e=document.createElement('div');e.className='card reel';e.innerHTML=`<img src="img/s${String(n).padStart(2,'0')}.webp" alt="">`;
